@@ -1,0 +1,47 @@
+{
+    "name": "@hacp0012/zenbase",
+    "version": "1.1.0",
+    "description": "Official Zenbase CLI: one-step project setup (init), browser authentication (login), app linking (link), MCP server configuration (mcp), and AI Agent Skills (skills).",
+    "type": "module",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "bin": {
+        "zenbase": "./dist/cli.js"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "files": [
+        "dist",
+        "skills",
+        "README.md"
+    ],
+    "scripts": {
+        "sync": "node scripts/sync-skills.mjs",
+        "build": "npm run sync && tsc -p tsconfig.json",
+        "typecheck": "tsc -p tsconfig.json --noEmit",
+        "test": "npm run build && node --test tests/*.test.mjs",
+        "prepack": "npm run build"
+    },
+    "keywords": [
+        "zenbase",
+        "baas",
+        "cli",
+        "mcp",
+        "skills",
+        "agent-skills",
+        "sdk",
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "vscode"
+    ],
+    "license": "MIT"
+}
