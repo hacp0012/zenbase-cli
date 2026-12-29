@@ -1,6 +1,6 @@
 {
     "name": "@hacp0012/zenbase",
-    "version": "1.1.4",
+    "version": "1.2.0",
     "description": "Official Zenbase CLI: one-step project setup (init), browser authentication (login), app linking (link), MCP server configuration (mcp), and AI Agent Skills (skills).",
     "type": "module",
     "main": "./dist/index.js",
